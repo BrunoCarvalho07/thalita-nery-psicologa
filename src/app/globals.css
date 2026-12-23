@@ -1,0 +1,278 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ==============================================================================
+   Design System — Thalita Nery | Psicologia Online (TCC)
+   Light Theme: Rosé & Branco (Porcelain + Dusty Velvet Rosé)
+   Dark Theme:  Rosé & Preto  (Obsidian Black + Luminous Blush Rosé)
+   ============================================================================== */
+
+:root {
+  --bg: #fffbfc;
+  --bg-elevated: #ffffff;
+  --bg-soft: #f9eef1;
+  --bg-muted: #f2dfe5;
+  --surface: rgba(255, 255, 255, 0.84);
+  --surface-strong: rgba(255, 255, 255, 0.94);
+
+  --text: #1f171a;
+  --text-muted: #68525a;
+  --text-subtle: #907780;
+
+  --rose: #c46d85;
+  --rose-deep: #98465e;
+  --rose-soft: #ecc7d2;
+  --rose-tint: rgba(196, 109, 133, 0.1);
+  --rose-glow: rgba(196, 109, 133, 0.24);
+  --champagne: #c9a798;
+
+  --border: rgba(152, 70, 94, 0.14);
+  --border-strong: rgba(152, 70, 94, 0.28);
+
+  --crisis-bg: #f6e8ec;
+  --crisis-border: rgba(152, 70, 94, 0.26);
+
+  --shadow-soft: 0 20px 55px -26px rgba(152, 70, 94, 0.2), 0 6px 20px -12px rgba(31, 23, 26, 0.06);
+  --shadow-3d: 0 32px 70px -24px rgba(152, 70, 94, 0.28), 0 12px 28px -14px rgba(31, 23, 26, 0.12);
+  --grid-line: rgba(152, 70, 94, 0.055);
+}
+
+.dark {
+  --bg: #090708;
+  --bg-elevated: #120e10;
+  --bg-soft: #1a1215;
+  --bg-muted: #26191e;
+  --surface: rgba(18, 14, 16, 0.8);
+  --surface-strong: rgba(20, 15, 17, 0.94);
+
+  --text: #f9f0f3;
+  --text-muted: #cab3bb;
+  --text-subtle: #977f87;
+
+  --rose: #e39aae;
+  --rose-deep: #f2bccb;
+  --rose-soft: #5c2d3c;
+  --rose-tint: rgba(227, 154, 174, 0.12);
+  --rose-glow: rgba(227, 154, 174, 0.26);
+  --champagne: #d8b5a7;
+
+  --border: rgba(227, 154, 174, 0.16);
+  --border-strong: rgba(227, 154, 174, 0.36);
+
+  --crisis-bg: #140d10;
+  --crisis-border: rgba(227, 154, 174, 0.26);
+
+  --shadow-soft: 0 24px 60px -24px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(227, 154, 174, 0.1);
+  --shadow-3d: 0 36px 80px -22px rgba(0, 0, 0, 0.88), 0 0 42px -12px rgba(227, 154, 174, 0.22);
+  --grid-line: rgba(227, 154, 174, 0.045);
+}
+
+@theme inline {
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-cormorant), ui-serif, Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg);
+  color: var(--text);
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.35s ease, color 0.35s ease;
+  overflow-x: clip;
+}
+
+/* Editorial Ambient Halo & Subtle Silk Grid */
+.editorial-backdrop {
+  background-image:
+    radial-gradient(ellipse 68% 48% at 78% 12%, var(--rose-glow), transparent 72%),
+    radial-gradient(ellipse 52% 42% at 14% 80%, rgba(201, 167, 152, 0.14), transparent 70%);
+}
+
+.editorial-grid {
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Focus rings for keyboard accessibility */
+:focus-visible {
+  outline: 2px solid var(--rose);
+  outline-offset: 3px;
+}
+
+/* Selection styling */
+::selection {
+  background: var(--rose-soft);
+  color: var(--text);
+}
+
+/* Glass Surface */
+.glass-surface {
+  background: var(--surface);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid var(--border);
+}
+
+.card-editorial {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-soft);
+}
+
+/* Signature Buttons */
+.btn-rose {
+  background: linear-gradient(135deg, #c46d85 0%, #a54f67 100%);
+  color: #fffbfc;
+  box-shadow: 0 14px 30px -14px rgba(152, 70, 94, 0.65);
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.25s ease,
+              filter 0.25s ease;
+}
+
+.dark .btn-rose {
+  background: linear-gradient(135deg, #e7a5b7 0%, #c8748d 100%);
+  color: #140c0f;
+  box-shadow: 0 14px 34px -14px rgba(227, 154, 174, 0.45);
+}
+
+.btn-rose:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.04);
+  box-shadow: 0 20px 38px -16px rgba(152, 70, 94, 0.72);
+}
+
+.btn-rose:active {
+  transform: translateY(0);
+}
+
+.btn-outline-rose {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+  transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+
+.btn-outline-rose:hover {
+  background: var(--rose-tint);
+  border-color: var(--rose);
+  transform: translateY(-1px);
+}
+
+/* Subtle Eyebrow */
+.eyebrow {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--rose-deep);
+}
+
+/* Scroll Reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition:
+    opacity 0.78s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.78s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Preloader Animations */
+@keyframes drawStroke {
+  0% {
+    stroke-dashoffset: 320;
+    opacity: 0.2;
+  }
+  70% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+}
+
+@keyframes softPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+  50% {
+    transform: scale(1.06);
+    opacity: 0.85;
+  }
+}
+
+@keyframes preloaderExit {
+  0% {
+    opacity: 1;
+    visibility: visible;
+  }
+  100% {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+}
+
+.psi-draw {
+  stroke-dasharray: 320;
+  stroke-dashoffset: 320;
+  animation: drawStroke 1.15s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.psi-ring-pulse {
+  transform-origin: center;
+  animation: softPulse 2.4s ease-in-out infinite;
+}
+
+/* 3D Photo Card float */
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.float-gentle {
+  animation: gentleFloat 7s ease-in-out infinite;
+}
+
+/* Reduced Motion Respect */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .psi-draw {
+    animation: none !important;
+    stroke-dashoffset: 0 !important;
+  }
+  .psi-ring-pulse,
+  .float-gentle {
+    animation: none !important;
+  }
+}
