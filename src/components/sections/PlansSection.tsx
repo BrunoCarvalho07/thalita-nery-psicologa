@@ -17,7 +17,7 @@ export function PlansSection() {
           <div className="mx-auto max-w-2xl text-center">
             <p className="eyebrow">Planos e sessões</p>
             <h2
-              className="mt-3 font-serif text-4xl font-normal leading-tight sm:text-5xl"
+              className="mt-3 font-serif title-section font-normal"
               style={{ color: "var(--text)" }}
             >
               Transparência desde o primeiro agendamento
@@ -38,7 +38,7 @@ export function PlansSection() {
             return (
               <ScrollReveal key={plan.id} delay={idx * 90}>
                 <article
-                  className="relative flex h-full flex-col rounded-[2rem] p-8 transition-transform duration-300 hover:-translate-y-1 sm:p-10"
+                  className="relative flex h-full flex-col rounded-[2rem] p-6 transition-transform duration-300 hover:-translate-y-1 sm:p-10"
                   style={{
                     backgroundColor: "var(--bg-elevated)",
                     border: isMonthly
@@ -49,7 +49,7 @@ export function PlansSection() {
                 >
                   <div className="flex items-center justify-between gap-4">
                     <span
-                      className="inline-flex items-center gap-1.5 rounded-full px-3.5 py-1 text-[0.7rem] font-semibold uppercase tracking-[0.14em]"
+                      className="inline-flex items-center gap-1.5 rounded-full px-3.5 py-1 text-[0.7rem] font-semibold uppercase tracking-[0.1em]"
                       style={{
                         backgroundColor: isMonthly
                           ? "var(--rose-tint)"
@@ -62,7 +62,7 @@ export function PlansSection() {
                       {plan.badge}
                     </span>
                     <span
-                      className="text-xs font-medium"
+                      className="shrink-0 whitespace-nowrap text-xs font-medium"
                       style={{ color: "var(--text-subtle)" }}
                     >
                       {plan.sessions} {plan.sessions === 1 ? "sessão" : "sessões"}
@@ -138,8 +138,7 @@ export function PlansSection() {
           className="mx-auto mt-8 max-w-2xl text-center text-xs leading-relaxed"
           style={{ color: "var(--text-subtle)" }}
         >
-          Valores referenciais exibidos para transparência e configuráveis em{" "}
-          <code>src/config/site.ts</code>. {siteConfig.cancellationPolicy}
+          {siteConfig.cancellationPolicy}
         </p>
       </div>
     </section>

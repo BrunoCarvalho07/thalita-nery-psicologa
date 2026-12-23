@@ -14,7 +14,7 @@ export const siteConfig = {
   crpConfigured:
     Boolean(process.env.NEXT_PUBLIC_THERAPIST_CRP) &&
     process.env.NEXT_PUBLIC_THERAPIST_CRP !== "CRP 06/000000",
-  ePsiNote: "Atendimento online conforme regulamentação do Conselho Federal de Psicologia (Resolução CFP nº 11/2018 e nº 09/2024).",
+  ePsiNote: "Atendimento online conforme regulamentação do Conselho Federal de Psicologia (Resolução CFP nº 09/2024).",
 
   // Contatos
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "psicologathalitanery@gmail.com",

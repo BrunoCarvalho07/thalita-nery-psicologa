@@ -23,20 +23,14 @@ export function AboutPreview() {
                 badgeText="Escuta Acolhedora"
               />
             </EditorialParallax>
-            <p
-              className="mt-5 text-center text-[0.7rem]"
-              style={{ color: "var(--text-subtle)" }}
-            >
-              {siteConfig.photos.about.caption}
-            </p>
           </ScrollReveal>
         </div>
 
         <div className="order-1 lg:order-2 lg:col-span-7">
           <ScrollReveal delay={80}>
-            <p className="eyebrow">Sobre a psicóloga</p>
+            <p className="eyebrow center-mobile">Sobre a psicóloga</p>
             <h2
-              className="mt-3 font-serif text-4xl font-normal leading-tight sm:text-5xl"
+              className="center-mobile mt-3 font-serif title-section font-normal"
               style={{ color: "var(--text)" }}
             >
               Um encontro humano,{" "}
@@ -66,7 +60,7 @@ export function AboutPreview() {
               </p>
             </div>
 
-            <div className="mt-8 flex flex-wrap gap-3">
+            <div className="mt-8 flex flex-wrap gap-3 max-md:justify-center">
               <span
                 className="rounded-full px-4 py-2 text-xs font-medium"
                 style={{

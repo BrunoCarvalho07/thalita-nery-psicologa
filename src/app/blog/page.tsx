@@ -19,7 +19,7 @@ export default function BlogIndexPage() {
         <div className="max-w-2xl">
           <p className="eyebrow">Psicoeducação & Leitura</p>
           <h1
-            className="mt-3 font-serif text-5xl font-normal leading-tight sm:text-6xl"
+            className="mt-3 font-serif title-page font-normal"
             style={{ color: "var(--text)" }}
           >
             Artigos temáticos

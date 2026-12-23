@@ -15,52 +15,51 @@ export function PsiLogo({
   subtitle = "Psicologia • TCC",
 }: PsiLogoProps) {
   const gradId = useId().replace(/:/g, "");
+  const [firstName, ...rest] = "Thalita Nery".split(" ");
 
   return (
-    <span className={cn("inline-flex items-center gap-3 select-none", className)}>
-      <svg
-        width={size}
-        height={size}
-        viewBox="0 0 64 64"
-        fill="none"
-        xmlns="http://www.w3.org/2000/svg"
-        aria-hidden="true"
-        className="shrink-0"
-      >
+    <span className={cn("inline-flex select-none items-center gap-2.5 sm:gap-3", className)}>
+      <svg width={size} height={size} viewBox="0 0 64 64" fill="none" aria-hidden="true" className="shrink-0">
         <defs>
-          <linearGradient id={gradId} x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="var(--rose-soft)" />
-            <stop offset="50%" stopColor="var(--rose)" />
-            <stop offset="100%" stopColor="var(--rose-deep)" />
+          <linearGradient id={gradId} x1="10" y1="6" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#d9859c" />
+            <stop offset="100%" stopColor="#8c3b53" />
           </linearGradient>
         </defs>
-        <circle cx="32" cy="32" r="29" stroke={`url(#${gradId})`} strokeWidth="1.4" opacity="0.72" />
-        <circle cx="32" cy="32" r="24" stroke={`url(#${gradId})`} strokeWidth="0.75" opacity="0.34" />
+        {/* Anel externo, gira ao passar o mouse */}
+        <circle
+          className="logo-ring"
+          cx="32"
+          cy="32"
+          r="30.5"
+          stroke="var(--rose)"
+          strokeWidth="1.2"
+          strokeDasharray="70 14 8 14"
+          strokeLinecap="round"
+        />
+        <circle cx="32" cy="32" r="25.5" fill={`url(#${gradId})`} />
         <path
-          d="M32 14V50M17.5 23C17.5 31.8 23.2 37.5 32 37.5C40.8 37.5 46.5 31.8 46.5 23"
-          stroke={`url(#${gradId})`}
-          strokeWidth="2.35"
+          d="M21 23.5c0 8.5 4.3 13 11 13s11-4.5 11-13M32 18.5v27M27 45.5h10"
+          stroke="#fffbfc"
+          strokeWidth="2.6"
           strokeLinecap="round"
           strokeLinejoin="round"
-        />
-        <path
-          d="M27.5 50H36.5M29 14H35"
-          stroke={`url(#${gradId})`}
-          strokeWidth="1.9"
-          strokeLinecap="round"
         />
       </svg>
 
       {withWordmark && (
-        <span className="flex flex-col leading-none">
+        <span className="flex flex-col whitespace-nowrap leading-none">
           <span
-            className="font-serif text-[1.42rem] font-medium tracking-[0.02em]"
+            className="font-serif text-[1.32rem] font-medium tracking-[0.01em] sm:text-[1.5rem]"
             style={{ color: "var(--text)" }}
           >
-            Thalita Nery
+            {firstName}{" "}
+            <em className="italic" style={{ color: "var(--rose-deep)" }}>
+              {rest.join(" ")}
+            </em>
           </span>
           <span
-            className="mt-1 text-[0.64rem] font-medium uppercase tracking-[0.2em]"
+            className="mt-1 text-[0.6rem] font-semibold uppercase tracking-[0.24em]"
             style={{ color: "var(--text-muted)" }}
           >
             {subtitle}

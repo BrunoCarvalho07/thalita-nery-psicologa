@@ -18,7 +18,7 @@ export function FaqSection() {
           <div className="text-center">
             <p className="eyebrow">Dúvidas frequentes</p>
             <h2
-              className="mt-3 font-serif text-4xl font-normal leading-tight sm:text-5xl"
+              className="mt-3 font-serif title-section font-normal"
               style={{ color: "var(--text)" }}
             >
               Perguntas sobre o atendimento
@@ -60,17 +60,23 @@ export function FaqSection() {
                       aria-hidden="true"
                     />
                   </button>
-                  {isOpen && (
-                    <div
-                      className="border-t px-6 pb-6 pt-4 text-sm leading-relaxed"
-                      style={{
-                        borderColor: "var(--border)",
-                        color: "var(--text-muted)",
-                      }}
-                    >
-                      {item.answer}
+                  <div
+                    className={`grid transition-[grid-template-rows,opacity,visibility] duration-500 ease-out ${
+                      isOpen ? "visible grid-rows-[1fr] opacity-100" : "invisible grid-rows-[0fr] opacity-0"
+                    }`}
+                  >
+                    <div className="overflow-hidden">
+                      <div
+                        className="border-t px-6 pb-6 pt-4 text-sm leading-relaxed"
+                        style={{
+                          borderColor: "var(--border)",
+                          color: "var(--text-muted)",
+                        }}
+                      >
+                        {item.answer}
+                      </div>
                     </div>
-                  )}
+                  </div>
                 </div>
               </ScrollReveal>
             );

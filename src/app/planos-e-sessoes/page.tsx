@@ -18,7 +18,7 @@ export default function PlanosESessoesPage() {
       <div className="mx-auto max-w-4xl px-4 pb-4 pt-8 text-center sm:px-6 lg:px-8">
         <p className="eyebrow">Modalidades</p>
         <h1
-          className="mt-3 font-serif text-5xl font-normal leading-tight sm:text-6xl"
+          className="mt-3 font-serif title-page font-normal"
           style={{ color: "var(--text)" }}
         >
           Planos e sessões

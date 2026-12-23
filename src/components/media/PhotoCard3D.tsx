@@ -169,7 +169,7 @@ export function PhotoCard3D({
       {/* Floating depth glass caption card */}
       {(floatingLabel || floatingSublabel) && (
         <div
-          className="glass-surface relative z-20 -mt-12 ml-4 mr-4 flex items-center gap-3.5 rounded-2xl px-4 py-3.5 sm:absolute sm:-bottom-5 sm:-left-6 sm:right-auto sm:mt-0 sm:max-w-[270px]"
+          className="glass-surface relative z-20 -mt-12 ml-4 mr-4 flex items-center gap-3.5 rounded-2xl px-4 py-3.5 sm:absolute sm:-bottom-5 sm:-left-6 sm:right-auto sm:mt-0 sm:max-w-[320px]"
           style={{
             boxShadow: "var(--shadow-soft)",
             transform: tilt.active
@@ -192,7 +192,7 @@ export function PhotoCard3D({
           <div className="min-w-0">
             {floatingLabel && (
               <p
-                className="truncate text-sm font-semibold"
+                className="text-sm font-semibold leading-snug"
                 style={{ color: "var(--text)" }}
               >
                 {floatingLabel}
@@ -200,7 +200,7 @@ export function PhotoCard3D({
             )}
             {floatingSublabel && (
               <p
-                className="truncate text-xs"
+                className="text-xs leading-snug"
                 style={{ color: "var(--text-muted)" }}
               >
                 {floatingSublabel}

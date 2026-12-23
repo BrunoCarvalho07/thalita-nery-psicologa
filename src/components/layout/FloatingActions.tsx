@@ -11,21 +11,22 @@ export function FloatingActions() {
   return (
     <aside
       aria-label="Canais rápidos de contato"
-      className="fixed bottom-5 right-4 z-40 flex flex-col items-end gap-2.5 sm:bottom-6 sm:right-6"
+      className="fixed bottom-[max(1rem,env(safe-area-inset-bottom))] right-3 z-40 flex flex-col items-end gap-3 sm:bottom-6 sm:right-6"
     >
       <a
         href={getInstagramUrl()}
         target="_blank"
         rel="noopener noreferrer"
         aria-label={`Instagram de ${siteConfig.name} (${siteConfig.instagramHandle})`}
-        title={`Instagram: ${siteConfig.instagramHandle}`}
-        className="glass-surface group inline-flex h-12 w-12 items-center justify-center rounded-full shadow-[var(--shadow-soft)] transition-all duration-300 hover:-translate-y-1 hover:scale-105"
-        style={{
-          color: "var(--rose-deep)",
-          borderColor: "var(--border-strong)",
-        }}
+        className="float-btn float-instagram"
+        style={{ ["--delay" as string]: "500ms" }}
       >
-        <Instagram className="h-5 w-5" aria-hidden="true" />
+        <span className="float-btn-inner">
+          <Instagram className="h-[22px] w-[22px]" aria-hidden="true" />
+        </span>
+        <span className="float-label" aria-hidden="true">
+          {siteConfig.instagramHandle}
+        </span>
       </a>
 
       <a
@@ -35,12 +36,14 @@ export function FloatingActions() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label={`Conversar pelo WhatsApp com ${siteConfig.name} (${siteConfig.whatsappDisplay})`}
-        title={`WhatsApp: ${siteConfig.whatsappDisplay}`}
-        className="btn-rose group inline-flex h-13 items-center gap-2 rounded-full px-4 shadow-[var(--shadow-3d)] transition-all duration-300 hover:-translate-y-1"
+        className="float-btn float-whatsapp"
+        style={{ ["--delay" as string]: "650ms" }}
       >
-        <MessageCircle className="h-5 w-5 shrink-0" aria-hidden="true" />
-        <span className="hidden text-xs font-semibold tracking-wide sm:inline">
-          WhatsApp
+        <span className="float-btn-inner">
+          <MessageCircle className="h-6 w-6" aria-hidden="true" />
+        </span>
+        <span className="float-label" aria-hidden="true">
+          Fale pelo WhatsApp
         </span>
       </a>
     </aside>

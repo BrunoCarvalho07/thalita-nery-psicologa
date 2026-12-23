@@ -17,7 +17,7 @@ export default function TerapiaOnlinePage() {
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
         <p className="eyebrow">Modalidade 100% online</p>
         <h1
-          className="mt-3 font-serif text-5xl font-normal leading-tight sm:text-6xl"
+          className="mt-3 font-serif title-page font-normal"
           style={{ color: "var(--text)" }}
         >
           Psicoterapia por videochamada com conforto e sigilo

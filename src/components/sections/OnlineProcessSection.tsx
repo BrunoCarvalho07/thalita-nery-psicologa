@@ -38,7 +38,7 @@ export function OnlineProcessSection() {
           <div className="mx-auto max-w-2xl text-center">
             <p className="eyebrow">Atendimento 100% online</p>
             <h2
-              className="mt-3 font-serif text-4xl font-normal leading-tight sm:text-5xl"
+              className="mt-3 font-serif title-section font-normal"
               style={{ color: "var(--text)" }}
             >
               Simples, sigiloso e de onde você estiver

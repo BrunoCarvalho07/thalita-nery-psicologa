@@ -41,10 +41,10 @@ export function ThemesSection() {
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <ScrollReveal>
-          <div className="max-w-2xl">
+          <div className="center-mobile max-w-2xl">
             <p className="eyebrow">Demandas acompanhadas</p>
             <h2
-              className="mt-3 font-serif text-4xl font-normal leading-tight sm:text-5xl"
+              className="mt-3 font-serif title-section font-normal"
               style={{ color: "var(--text)" }}
             >
               Temas frequentes na clínica online

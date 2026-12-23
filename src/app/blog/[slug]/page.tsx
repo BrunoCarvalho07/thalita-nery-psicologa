@@ -74,7 +74,7 @@ export default async function BlogArticlePage({
           </div>
 
           <h1
-            className="mt-5 font-serif text-4xl font-normal leading-tight sm:text-5xl"
+            className="mt-5 font-serif title-section font-normal"
             style={{ color: "var(--text)" }}
           >
             {article.title}

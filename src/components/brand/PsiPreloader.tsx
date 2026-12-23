@@ -21,13 +21,19 @@ export function PsiPreloader() {
 
     window.sessionStorage.setItem("tn_preloader_seen", "1");
     setPhase("visible");
+    const root = document.documentElement;
+    root.classList.add("preloading");
 
-    const exitTimer = window.setTimeout(() => setPhase("exiting"), 1150);
+    const exitTimer = window.setTimeout(() => {
+      setPhase("exiting");
+      root.classList.remove("preloading");
+    }, 1150);
     const hideTimer = window.setTimeout(() => setPhase("hidden"), 1700);
 
     return () => {
       window.clearTimeout(exitTimer);
       window.clearTimeout(hideTimer);
+      root.classList.remove("preloading");
     };
   }, []);
 

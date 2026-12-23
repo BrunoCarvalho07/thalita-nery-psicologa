@@ -13,9 +13,9 @@ export function HeroSection() {
 
       <div className="relative mx-auto grid max-w-7xl grid-cols-1 items-center gap-14 px-4 sm:px-6 lg:grid-cols-12 lg:gap-12 lg:px-8">
         {/* Left Editorial Copy */}
-        <div className="lg:col-span-7">
+        <div className="center-mobile lg:col-span-7">
           <div
-            className="mb-6 inline-flex items-center gap-2.5 rounded-full px-4 py-1.5 text-xs font-medium"
+            className="enter mb-6 inline-flex items-center gap-2.5 rounded-full px-4 py-1.5 text-xs font-medium"
             style={{
               backgroundColor: "var(--rose-tint)",
               border: "1px solid var(--border)",
@@ -31,8 +31,8 @@ export function HeroSection() {
           </div>
 
           <h1
-            className="font-serif text-[2.85rem] font-normal leading-[1.06] tracking-[-0.015em] sm:text-[3.75rem] lg:text-[4.5rem]"
-            style={{ color: "var(--text)" }}
+            className="enter font-serif title-hero font-normal tracking-[-0.015em]"
+            style={{ color: "var(--text)", ["--delay" as string]: "100ms" }}
           >
             Cuidado emocional com{" "}
             <em className="font-normal italic" style={{ color: "var(--rose-deep)" }}>
@@ -42,8 +42,8 @@ export function HeroSection() {
           </h1>
 
           <p
-            className="mt-6 max-w-xl text-base leading-relaxed sm:text-[1.08rem]"
-            style={{ color: "var(--text-muted)" }}
+            className="enter mt-6 max-w-xl text-base leading-relaxed max-md:mx-auto sm:text-[1.08rem]"
+            style={{ color: "var(--text-muted)", ["--delay" as string]: "220ms" }}
           >
             Sou <strong className="font-semibold" style={{ color: "var(--text)" }}>{siteConfig.name}</strong>,
             psicóloga clínica atuante na{" "}
@@ -55,7 +55,10 @@ export function HeroSection() {
             conscientes — no seu ritmo.
           </p>
 
-          <div className="mt-9 flex flex-col gap-3.5 sm:flex-row sm:items-center">
+          <div
+            className="enter mt-9 flex flex-col gap-3.5 sm:flex-row sm:items-center max-md:justify-center"
+            style={{ ["--delay" as string]: "340ms" }}
+          >
             <Link
               href="/agendar"
               className="btn-rose inline-flex items-center justify-center gap-2.5 rounded-full px-7 py-4 text-sm font-semibold"
@@ -75,8 +78,8 @@ export function HeroSection() {
 
           {/* Sober ethical trust strip */}
           <dl
-            className="mt-12 grid grid-cols-1 gap-4 border-t pt-7 sm:grid-cols-3"
-            style={{ borderColor: "var(--border)" }}
+            className="enter mt-12 grid grid-cols-1 gap-4 border-t pt-7 text-left max-sm:mx-auto max-sm:max-w-xs sm:grid-cols-3"
+            style={{ borderColor: "var(--border)", ["--delay" as string]: "460ms" }}
           >
             <div className="flex items-start gap-2.5">
               <Video
@@ -129,7 +132,7 @@ export function HeroSection() {
         </div>
 
         {/* Right 3D Photo Stage */}
-        <div className="lg:col-span-5">
+        <div className="enter lg:col-span-5" style={{ ["--delay" as string]: "250ms" }}>
           <PhotoCard3D
             src={siteConfig.photos.hero.src}
             alt={siteConfig.photos.hero.alt}
@@ -138,12 +141,6 @@ export function HeroSection() {
             floatingLabel={siteConfig.name}
             floatingSublabel={`${siteConfig.shortRole} • ${siteConfig.crp}`}
           />
-          <p
-            className="mt-10 text-center text-[0.7rem] tracking-wide sm:mt-12"
-            style={{ color: "var(--text-subtle)" }}
-          >
-            {siteConfig.photos.hero.caption}
-          </p>
         </div>
       </div>
     </section>

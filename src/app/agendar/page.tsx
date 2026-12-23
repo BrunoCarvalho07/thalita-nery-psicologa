@@ -24,7 +24,7 @@ export default async function AgendarPage({
         <div className="mb-10 max-w-2xl">
           <p className="eyebrow">Agenda online</p>
           <h1
-            className="mt-3 font-serif text-4xl font-normal leading-tight sm:text-5xl"
+            className="mt-3 font-serif title-section font-normal"
             style={{ color: "var(--text)" }}
           >
             Reserve seu horário com tranquilidade

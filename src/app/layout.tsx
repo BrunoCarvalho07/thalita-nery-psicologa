@@ -4,6 +4,7 @@ import { PsiPreloader } from "@/components/brand/PsiPreloader";
 import { FloatingActions } from "@/components/layout/FloatingActions";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
+import { PageEffects } from "@/components/motion/PageEffects";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ThemeProvider } from "@/components/theme/ThemeProvider";
 import { siteConfig } from "@/config/site";
@@ -88,6 +89,7 @@ export default function RootLayout({
         <ThemeProvider>
           <JsonLd data={[buildPersonJsonLd(), buildMedicalBusinessJsonLd()]} />
           <PsiPreloader />
+          <PageEffects />
           <div className="flex min-h-screen flex-col">
             <Header />
             <main className="flex-1">{children}</main>

@@ -31,7 +31,7 @@ export function ScrollReveal({ children, className, delay = 0 }: ScrollRevealPro
           }
         }
       },
-      { threshold: 0.14, rootMargin: "0px 0px -36px 0px" }
+      { threshold: 0.08, rootMargin: "0px 0px -36px 0px" }
     );
 
     observer.observe(el);

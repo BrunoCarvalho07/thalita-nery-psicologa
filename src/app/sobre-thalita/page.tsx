@@ -20,7 +20,7 @@ export default function SobreThalitaPage() {
           <div className="lg:col-span-7">
             <p className="eyebrow">Sobre a psicóloga</p>
             <h1
-              className="mt-3 font-serif text-5xl font-normal leading-tight sm:text-6xl"
+              className="mt-3 font-serif title-page font-normal"
               style={{ color: "var(--text)" }}
             >
               {siteConfig.name}
@@ -83,12 +83,6 @@ export default function SobreThalitaPage() {
               floatingLabel={siteConfig.name}
               floatingSublabel={siteConfig.crp}
             />
-            <p
-              className="mt-10 text-center text-[0.7rem]"
-              style={{ color: "var(--text-subtle)" }}
-            >
-              {siteConfig.photos.about.caption}
-            </p>
           </div>
         </div>
 
@@ -154,10 +148,8 @@ export default function SobreThalitaPage() {
             Registro e Transparência Profissional
           </p>
           <p className="mt-2">
-            Número de registro configurado: <strong>{siteConfig.crp}</strong>.{" "}
-            {siteConfig.ePsiNote} Caso deseje inserir sua formação acadêmica detalhada
-            (universidade, pós-graduação e cursos em TCC), basta editar este texto em{" "}
-            <code>src/app/sobre-thalita/page.tsx</code>.
+            Número de registro: <strong>{siteConfig.crp}</strong>.{" "}
+            {siteConfig.ePsiNote}
           </p>
         </div>
       </div>

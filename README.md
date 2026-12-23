@@ -71,10 +71,10 @@ Em caso de falha de rede ou API, o serviço realiza **até 3 tentativas com back
 ## 5. Checklist de Deploy, LGPD/CRP e Testes
 
 ### Ética & CRP
-- [ ] Atualizar `NEXT_PUBLIC_THERAPIST_CRP` com o número oficial de registro e confirmar e-Psi ativo.
+- [ ] Atualizar `NEXT_PUBLIC_THERAPIST_CRP` com o número oficial de registro.
 - [ ] Revisar textos da página `/sobre-thalita` com formação acadêmica e especializações reais.
 - [ ] Confirmar que os valores referenciais em `src/config/site.ts` refletem os honorários vigentes.
-- [ ] Conferir que o **bloco de crise (CVV 188, SAMU 192, CAPS)** permanece visível no rodapé de todas as páginas.
+- [ ] Conferir que o **aviso de crise (CVV 188, SAMU 192, CAPS)** permanece visível no rodapé de todas as páginas.
 - [ ] Atualizar `NEXT_PUBLIC_INSTAGRAM_HANDLE` com o `@` real.
 
 ### LGPD & Segurança
