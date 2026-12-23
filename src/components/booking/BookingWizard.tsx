@@ -7,10 +7,10 @@ import {
   Clock,
   Loader2,
   Mail,
-  MessageCircle,
   ShieldCheck,
   Sparkles,
 } from "lucide-react";
+import { FaWhatsapp } from "react-icons/fa6";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { siteConfig } from "@/config/site";
@@ -254,7 +254,7 @@ export function BookingWizard({ initialPlan = "AVULSA" }: BookingWizardProps) {
               color: "var(--text-muted)",
             }}
           >
-            <MessageCircle className="h-4 w-4 shrink-0" style={{ color: "var(--rose)" }} />
+            <FaWhatsapp className="h-4 w-4 shrink-0" style={{ color: "var(--rose)" }} />
             <span>
               WhatsApp automático:{" "}
               <strong style={{ color: "var(--text)" }}>
@@ -275,7 +275,7 @@ export function BookingWizard({ initialPlan = "AVULSA" }: BookingWizardProps) {
             rel="noopener noreferrer"
             className="btn-rose inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold"
           >
-            <MessageCircle className="h-4 w-4" />
+            <FaWhatsapp className="h-4 w-4" />
             Enviar resumo no WhatsApp agora
           </a>
           <button

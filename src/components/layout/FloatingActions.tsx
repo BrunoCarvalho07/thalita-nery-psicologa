@@ -1,7 +1,8 @@
 "use client";
 
-import { Instagram, MessageCircle } from "lucide-react";
+import { Instagram } from "lucide-react";
 import { usePathname } from "next/navigation";
+import { FaWhatsapp } from "react-icons/fa6";
 import { getInstagramUrl, getWhatsAppUrl, siteConfig } from "@/config/site";
 
 export function FloatingActions() {
@@ -40,7 +41,7 @@ export function FloatingActions() {
         style={{ ["--delay" as string]: "650ms" }}
       >
         <span className="float-btn-inner">
-          <MessageCircle className="h-6 w-6" aria-hidden="true" />
+          <FaWhatsapp className="h-7 w-7" aria-hidden="true" />
         </span>
         <span className="float-label" aria-hidden="true">
           Fale pelo WhatsApp

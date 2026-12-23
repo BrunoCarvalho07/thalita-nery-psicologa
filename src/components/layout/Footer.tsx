@@ -1,8 +1,9 @@
 "use client";
 
-import { ArrowUp, Calendar, Instagram, Lock, Mail, MessageCircle } from "lucide-react";
+import { ArrowUp, Calendar, Instagram, Lock, Mail } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { FaWhatsapp } from "react-icons/fa6";
 import { PsiLogo } from "@/components/brand/PsiLogo";
 import { getInstagramUrl, getWhatsAppUrl, siteConfig } from "@/config/site";
 
@@ -70,7 +71,7 @@ export function Footer() {
               rel="noopener noreferrer"
               className="btn-outline-rose inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 text-sm font-medium"
             >
-              <MessageCircle className="h-4 w-4" aria-hidden="true" />
+              <FaWhatsapp className="h-4 w-4" aria-hidden="true" />
               Tirar uma dúvida
             </a>
           </div>
@@ -94,7 +95,7 @@ export function Footer() {
                 <Instagram className="h-[18px] w-[18px]" aria-hidden="true" />
               </a>
               <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" className="social-btn">
-                <MessageCircle className="h-[18px] w-[18px]" aria-hidden="true" />
+                <FaWhatsapp className="h-[18px] w-[18px]" aria-hidden="true" />
               </a>
               <a href={`mailto:${siteConfig.email}`} aria-label="E-mail" className="social-btn">
                 <Mail className="h-[18px] w-[18px]" aria-hidden="true" />
