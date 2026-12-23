@@ -25,6 +25,9 @@ export function Header() {
     setOpen(false);
   }, [pathname]);
 
+  const isNavItemActive = (href: string) =>
+    pathname === href || (href !== "/" && Boolean(pathname?.startsWith(href)));
+
   // Oculta header institucional dentro do painel restrito
   if (pathname?.startsWith("/painel")) return null;
 
@@ -58,9 +61,7 @@ export function Header() {
             className="hidden items-center gap-1 lg:flex"
           >
             {siteConfig.nav.map((item) => {
-              const active =
-                pathname === item.href ||
-                (item.href !== "/" && pathname?.startsWith(item.href));
+              const active = isNavItemActive(item.href);
               return (
                 <Link
                   key={item.href}
@@ -114,9 +115,7 @@ export function Header() {
           >
             <div className="flex flex-col gap-1.5">
               {siteConfig.nav.map((item) => {
-                const active =
-                  pathname === item.href ||
-                  (item.href !== "/" && pathname?.startsWith(item.href));
+                const active = isNavItemActive(item.href);
                 return (
                   <Link
                     key={item.href}
